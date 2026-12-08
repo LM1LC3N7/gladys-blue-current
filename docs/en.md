@@ -106,3 +106,5 @@ The integration talks only to Blue Current
 (`wss://motown.bluecurrent.nl`). It never logs the token. In `/data` it keeps
 only the end of a request-limit pause and, after a refusal, a hash of the
 refused token with the time of the next try.
+
+Blue Current and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

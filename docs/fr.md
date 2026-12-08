@@ -111,3 +111,5 @@ L'intégration ne parle qu'à Blue Current (`wss://motown.bluecurrent.nl`).
 Elle n'écrit jamais le jeton dans les journaux. Dans `/data`, elle garde
 seulement la fin d'une pause pour limite de requêtes et, après un refus, une
 empreinte du jeton refusé avec l'heure du prochain essai.
+
+Blue Current et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.

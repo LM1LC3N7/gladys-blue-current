@@ -195,3 +195,4 @@ up to date at the end of every milestone.
   text/select need 4.86.0).
 - **Offline**: the readings keep their last value; the status, the
   connector and the badge (unreachable) say it.
+- 2026-12-08 — Logo: not found; the charge point maker's site https://www.bluecurrent.nl/ is rendered by JavaScript (no logo, no legal page readable); bluecurrent.com is another company (Blue Current Inc., batteries). Holder: 'their respective owner'.

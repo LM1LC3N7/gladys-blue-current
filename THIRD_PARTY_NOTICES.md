@@ -59,3 +59,5 @@ Installed by npm with their own license files, shipped in the image under
 - [`ws`](https://github.com/websockets/ws), MIT License, the WebSocket client.
 - [`@gladysassistant/integration-sdk`](https://www.npmjs.com/package/@gladysassistant/integration-sdk),
   the Gladys integration SDK, and its dependencies.
+
+Blue Current and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

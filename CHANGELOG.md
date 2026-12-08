@@ -12,6 +12,7 @@ the notes of the version's GitHub Release.
 
 ### Changed
 
+- Trademark notice added (Blue Current and its logo, unofficial integration)
 - Declared for the Netherlands and Belgium only (`countries: ["NL", "BE"]`): the Gladys catalog of an
   instance located elsewhere no longer lists it in its browse views (the
   search still finds it). Requires Gladys 5.3.0 or later.
